@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 348" fill="#7d1325" text-anchor="middle" font-family="Arial,sans-serif">
+<rect width="240" height="348" fill="#ffb7a9"/>
+<path d="M-35 104Q140 64 249 151V343H-35Z" fill="#ec544c"/>
+<g transform="rotate(-12 120 153)"><rect x="17" y="70" width="206" height="154" fill="#fff0cd"/>
+<path d="M17 70 120 179 223 70M17 224l75-75m131 75-75-75" fill="none" stroke="#ad482e" stroke-width="2"/>
+<path d="M120 175C52 131 109 110 120 134C141 108 182 139 120 175" fill="#dd252c"/></g>
+<g fill="#fff0cd" font-family="Georgia" font-style="italic"><text x="120" y="265" font-size="24">Postcards from</text><text x="120" y="324" font-size="77">June</text></g>
+</svg>

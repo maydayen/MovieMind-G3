@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 348" fill="#15131b" text-anchor="middle" font-family="Arial,sans-serif">
+<rect width="240" height="348" fill="#ffbc34"/>
+<path d="M0 230Q50 130 121 198T240 168V348H0Z" fill="#f64d35"/>
+<g transform="rotate(-16 128 227)"><circle cx="119" cy="240" r="78" fill="#fff4d7"/><circle cx="119" cy="240" r="68" fill="#15131b"/><ellipse cx="96" cy="217" rx="8" ry="17" fill="#fff4d7"/><ellipse cx="141" cy="217" rx="8" ry="17" fill="#fff4d7"/><path d="M77 248q45 78 85 0" fill="none" stroke="#fff4d7" stroke-width="9"/></g>
+<path d="m33 170 24 14-23 4zm141 124 32 2-23 22zM12 266l9-27 7 19z" fill="#ffbc34"/>
+<text x="120" y="49" font-family="Georgia" font-style="italic" font-size="32">A Very</text>
+<g font-size="53" font-weight="900" letter-spacing="-3"><text x="120" y="98">SMALL</text><text x="120" y="145">PARADE</text></g>
+</svg>

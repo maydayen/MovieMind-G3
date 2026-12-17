@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 348" fill="#f4e6c3" text-anchor="middle" font-family="Arial,sans-serif">
+<rect width="240" height="348" fill="#101419"/>
+<circle cx="120" cy="131" r="92" fill="#e94432"/>
+<path fill="#101419" d="M14 178h38v-22h22v-31h28v-20h16V67h4v38h10v20h26v31h34v22h37l-24 44H38Z"/>
+<path stroke="#ffb75f" stroke-width="7" stroke-dasharray="9 5" d="M85 140h67M65 166h114"/>
+<path fill="#e94432" d="M12 213h215l-91 3z"/>
+<path fill="#e94432" d="M22 218h197l-91 3z"/>
+<path fill="#e94432" d="M32 223h179l-91 3z"/>
+<path fill="#e94432" d="M42 228h161l-91 3z"/>
+<path fill="#e94432" d="M52 233h143l-91 3z"/>
+<path fill="#e94432" d="M62 238h125l-91 3z"/>
+<path fill="#e94432" d="M72 243h107l-91 3z"/>
+<path fill="#e94432" d="M82 248h89l-91 3z"/>
+<path fill="#e94432" d="M92 253h71l-91 3z"/>
+<text x="120" y="282" font-size="14" letter-spacing="6">THE MIDNIGHT</text>
+<text x="120" y="330" font-family="Georgia" font-size="57">FERRY</text>
+</svg>
