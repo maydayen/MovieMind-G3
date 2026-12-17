@@ -34,6 +34,7 @@
     <a class="skip" href="#finder">Skip to preferences</a>
     <div class="wrap">
       <a href="index.html" class="brand"><img src="assets/mark.svg" alt="" width="35" height="35">MovieMind</a>
+      <a class="jump" href="#popular">Popular films</a>
       <button id="help" onclick="document.querySelector('dialog').showModal()"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 2.83Q12 12 12 14m0 3v.1"/></svg> How it works</button>
     </div>
   </header>
@@ -69,12 +70,24 @@
           <button type="button">Edit preferences</button>
         </div>
     </section>
+    <section id="popular" aria-labelledby="chart-title">
+      <div class="wrap">
+        <h2 id="chart-title">Popular in Malaysia</h2>
+        <p>Netflix movie chart · 7–13 December 2026</p>
+        <ol>
+          <li>Cek Khodam</li>
+          <li>Spider-Man: Brand New Day</li>
+          <li>Sekawan Limo 2</li>
+        </ol>
+        <a href="https://www.netflix.com/tudum/top10/malaysia" target="_blank" rel="noopener noreferrer">View the latest Netflix Top 10 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
   </main>
   <dialog aria-labelledby="about">
     <h2 id="about">How MovieMind works</h2>
     <p>Try six fictional movies. Set a time limit from 1 to 600 minutes. Longer films are left out.</p>
     <p>Matches for both genre and mood come first. Films that match one choice follow, with shorter films first in a tie.</p>
-    <p>Leave both choices open to browse by length. Your selections stay in this tab.</p>
+    <p>Leave both choices open to browse by length. Your selections stay in this tab. The separate Netflix chart is a dated snapshot and does not influence your sample picks.</p>
     <form method="dialog"><button class="btn">Back to movies</button></form>
   </dialog>
 </body>
