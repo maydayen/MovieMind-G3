@@ -76,7 +76,7 @@ Funnel Display carries the opening question, section headings (32px, 500) and fi
 
 ## Layout
 
-The two equal columns share a centred frame (90%, up to 1320px) with a 24px gap. The form spans up to 540px. At 1060px controls use smaller type. At 800px the layout stacks and the three-column poster grid becomes one strip of six. At 480px fields stack with 13px gaps.
+The two equal columns share a centred frame (90%, up to 1320px) with a 24px gap. The form fills its column and uses a 540px maximum in the stacked layout. At 1060px controls use smaller type. At 800px the layout stacks and the three-column poster grid becomes one strip of six. At 480px fields stack with 13px gaps.
 
 ## Elevation & Depth
 
