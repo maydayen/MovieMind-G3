@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T12:27:03.215Z",
+  "title": "Design System: MovieMind",
+  "extensions": {
+    "colorMeta": {
+      "sky": {
+        "canonical": "#5ab9fc",
+        "displayName": "Sky",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.021 252)",
+          "oklch(26% 0.0504 252)",
+          "oklch(38% 0.0952 252)",
+          "oklch(50% 0.1218 252)",
+          "oklch(62% 0.14 252)",
+          "oklch(74% 0.126 252)",
+          "oklch(85% 0.0728 252)",
+          "oklch(95% 0.0224 252)"
+        ]
+      },
+      "midnight": {
+        "canonical": "#0a0d14",
+        "displayName": "Midnight",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.006 252)",
+          "oklch(26% 0.0144 252)",
+          "oklch(38% 0.0272 252)",
+          "oklch(50% 0.0348 252)",
+          "oklch(62% 0.04 252)",
+          "oklch(74% 0.036 252)",
+          "oklch(85% 0.0208 252)",
+          "oklch(95% 0.0064 252)"
+        ]
+      },
+      "surface": {
+        "canonical": "#131824",
+        "displayName": "Surface",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.006 252)",
+          "oklch(26% 0.0144 252)",
+          "oklch(38% 0.0272 252)",
+          "oklch(50% 0.0348 252)",
+          "oklch(62% 0.04 252)",
+          "oklch(74% 0.036 252)",
+          "oklch(85% 0.0208 252)",
+          "oklch(95% 0.0064 252)"
+        ]
+      },
+      "ink": {
+        "canonical": "#e9edf3",
+        "displayName": "Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.006 252)",
+          "oklch(26% 0.0144 252)",
+          "oklch(38% 0.0272 252)",
+          "oklch(50% 0.0348 252)",
+          "oklch(62% 0.04 252)",
+          "oklch(74% 0.036 252)",
+          "oklch(85% 0.0208 252)",
+          "oklch(95% 0.0064 252)"
+        ]
+      },
+      "detail": {
+        "canonical": "#bbc6d8",
+        "displayName": "Detail",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.006 252)",
+          "oklch(26% 0.0144 252)",
+          "oklch(38% 0.0272 252)",
+          "oklch(50% 0.0348 252)",
+          "oklch(62% 0.04 252)",
+          "oklch(74% 0.036 252)",
+          "oklch(85% 0.0208 252)",
+          "oklch(95% 0.0064 252)"
+        ]
+      },
+      "border": {
+        "canonical": "#344055",
+        "displayName": "Border",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.006 252)",
+          "oklch(26% 0.0144 252)",
+          "oklch(38% 0.0272 252)",
+          "oklch(50% 0.0348 252)",
+          "oklch(62% 0.04 252)",
+          "oklch(74% 0.036 252)",
+          "oklch(85% 0.0208 252)",
+          "oklch(95% 0.0064 252)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Opening question"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Instructions and explanations"
+      }
+    },
+    "motion": [
+      {
+        "name": "button",
+        "value": "transform .18s",
+        "purpose": "Hover and press feedback"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1060px"
+      },
+      {
+        "name": "stack",
+        "value": "800px"
+      },
+      {
+        "name": "phone",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Find movies",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "html": "<button class=\"ds-button-primary\">Find movies <svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></button>",
+      "css": ".ds-button-primary{box-sizing:border-box;font:500 18px/1.45 \"Funnel Sans\",system-ui,sans-serif;background:none;color:#e9edf3;border:0;padding:0;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;height:54px;padding:0 15px;border-radius:12px;background:#5ab9fc;color:#0a0d14;font-weight:600;transition:transform .18s}.ds-button-primary:hover{transform:translateY(-2px);background:#8dceff}.ds-button-primary:focus-visible{outline:3px solid #5ab9fc;outline-offset:4px}.ds-button-primary:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Genre",
+      "kind": "input",
+      "refersTo": "select",
+      "html": "<select class=\"ds-select\" aria-label=\"Genre\"><option>Any genre</option><option>Drama</option></select>",
+      "css": ".ds-select{box-sizing:border-box;font:500 18px/1.45 \"Funnel Sans\",system-ui,sans-serif;background:none;color:#e9edf3;border:0;padding:0;height:54px;padding:0 14px;border-radius:12px;background:#131824;border:1px solid #344055;color-scheme:dark;cursor:pointer}.ds-select:hover{border-color:#8094ae}.ds-select:focus-visible{outline:3px solid #5ab9fc;outline-offset:4px}.ds-select:active{border-color:#8094ae}"
+    },
+    {
+      "name": "Time limit",
+      "kind": "input",
+      "refersTo": "time",
+      "html": "<label class=\"ds-time\"><input aria-label=\"Time limit in minutes\" type=\"number\" min=\"1\" max=\"600\" value=\"120\" required> min</label>",
+      "css": ".ds-time{box-sizing:border-box;font:500 18px/1.45 \"Funnel Sans\",system-ui,sans-serif;background:none;color:#e9edf3;border:0;padding:0;height:54px;padding:0 14px;border-radius:12px;background:#131824;border:1px solid #344055;color-scheme:dark;display:flex;align-items:center;gap:8px;color:#bbc6d8}.ds-time input{width:100%;height:44px;background:none;border:none;font:inherit;color:#e9edf3}.ds-time input:focus-visible{outline:3px solid #5ab9fc;outline-offset:4px}.ds-time:hover{border-color:#8094ae}.ds-time:focus-visible{outline:3px solid #5ab9fc;outline-offset:4px}.ds-time:active{border-color:#8094ae}"
+    },
+    {
+      "name": "How it works",
+      "kind": "button",
+      "refersTo": "help",
+      "html": "<button class=\"ds-help\"><svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9 9a3 3 0 1 1 4 2.83Q12 12 12 14m0 3v.1\"/></svg> How it works</button>",
+      "css": ".ds-help{box-sizing:border-box;font:500 18px/1.45 \"Funnel Sans\",system-ui,sans-serif;background:none;color:#e9edf3;border:0;padding:0;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-size:16px;font-weight:400}.ds-help:hover{color:#5ab9fc}.ds-help:focus-visible{outline:3px solid #5ab9fc;outline-offset:4px}.ds-help:active{opacity:.9}"
+    },
+    {
+      "name": "Edit preferences",
+      "kind": "button",
+      "refersTo": "edit",
+      "html": "<button class=\"ds-edit\">Edit preferences</button>",
+      "css": ".ds-edit{box-sizing:border-box;font:500 18px/1.45 \"Funnel Sans\",system-ui,sans-serif;background:none;color:#e9edf3;border:0;padding:0;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;color:#5ab9fc;font-size:17px;font-weight:400;text-decoration:underline;text-underline-offset:5px}.ds-edit:hover{color:#e9edf3}.ds-edit:focus-visible{outline:3px solid #5ab9fc;outline-offset:4px}.ds-edit:active{opacity:.9}"
+    },
+    {
+      "name": "Ranked film",
+      "kind": "custom",
+      "refersTo": "result",
+      "html": "<div class=\"ds-result\">01<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 348\" width=\"52\" height=\"75.4\" fill=\"#fff3cd\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\">\n<rect width=\"240\" height=\"348\" fill=\"#0d3056\"/>\n<defs><linearGradient id=\"ds-orbit\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffedb9\"/><stop offset=\".45\" stop-color=\"#f5773e\"/><stop offset=\"1\" stop-color=\"#961c27\"/></linearGradient></defs>\n<circle cx=\"120\" cy=\"195\" r=\"94\" fill=\"url(#ds-orbit)\"/>\n<g fill=\"none\" stroke=\"#fff2ce\" transform=\"rotate(-33 120 195)\">\n<ellipse cx=\"120\" cy=\"195\" rx=\"168\" ry=\"20\"/>\n<ellipse cx=\"120\" cy=\"195\" rx=\"168\" ry=\"25\"/>\n<ellipse cx=\"120\" cy=\"195\" rx=\"168\" ry=\"33\"/>\n<ellipse cx=\"120\" cy=\"195\" rx=\"168\" ry=\"48\"/>\n</g><circle cx=\"193\" cy=\"118\" r=\"13\"/>\n<path d=\"M28 123v26m-12-13h24M178 270v40m-19-20h38\" stroke=\"#fff3cd\"/>\n<text x=\"120\" y=\"44\" letter-spacing=\"5\" font-size=\"14\">SIGNAL FROM</text>\n<text x=\"120\" y=\"82\" font-weight=\"900\" font-size=\"41\" letter-spacing=\"-2\">CALLISTO</text>\n</svg><div><strong>Signal from Callisto</strong><div>Sci-Fi · Exciting · 129 min</div><span>Matches your genre and mood</span></div></div>",
+      "css": ".ds-result{box-sizing:border-box;font:500 18px/1.45 \"Funnel Sans\",system-ui,sans-serif;background:none;color:#e9edf3;border:0;padding:0;display:flex;align-items:center;gap:14px;border-top:1px solid #293140;padding:13px 0;font-size:15px;font-weight:400;color:#bbc6d8;font-variant-numeric:tabular-nums}.ds-result svg{border-radius:4px;flex:none}.ds-result strong{font:600 20px \"Funnel Display\",system-ui,sans-serif;color:#e9edf3}.ds-result span{color:#5ab9fc}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Midnight cinema programme",
+    "overview": "Six illustrated posters bring the colour of a cinema lobby to a quiet midnight background. The large opening question gives the evening a conversational tone.\n\nWhen the viewer submits their choices, the same artwork becomes a set of small visual landmarks beside the film titles.",
+    "keyCharacteristics": [
+      "Sky blue controls on midnight",
+      "Italic emphasis in the opening question",
+      "Compact ranked listings with a reason for each pick"
+    ],
+    "rules": [
+      {
+        "name": "The Sky Blue Rule",
+        "body": "Use sky blue for the main action, focus rings, field icons and match reasons. Keep supporting details pale blue-grey so the reason stands out.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep the 240 × 348 poster proportions in both views.",
+      "Do show the match reason directly below genre, mood and runtime."
+    ],
+    "donts": [
+      "Don't hide the minute unit inside placeholder text.",
+      "Don't add shadows to individual film rows."
+    ]
+  }
+}
