@@ -24,6 +24,8 @@
       addEventListener('DOMContentLoaded', () => import('./assets/moments/moments.js'));
     }
   </script>
+  <script defer src="js/preview.js"></script>
+  <script defer src="js/finder.js"></script>
 </head>
 <body>
   <!-- Software | Night and sky blue | Funnel | poster collage | liquid type | arrow -->
@@ -54,6 +56,12 @@
         </form>
           <small>Preview with 6 fictional films</small>
           <noscript>Enable JavaScript to try the movie finder.</noscript>
+        </div>
+        <div id="results" hidden>
+          <h2 tabindex="-1">Your sample picks</h2>
+          <p>Try more time, or leave the genre and mood open.</p>
+          <ol></ol>
+          <button type="button">Edit preferences</button>
         </div>
         <div class="posters" data-enter-media aria-hidden="true">
           <img src="assets/posters/orbit.svg" width="240" height="348" alt="">
