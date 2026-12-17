@@ -1,5 +1,7 @@
 # MovieMind data sources
 
+[Data dictionary and coverage checks](data-dictionary.md) · [Raw files and licence](raw/ml-latest-small/README.txt)
+
 ## MovieLens Latest Small
 
 GroupLens Research at the University of Minnesota released this development snapshot on **26 September 2018**. We retrieved the [official archive](https://files.grouplens.org/datasets/movielens/ml-latest-small.zip) on 17 December 2026. Its activity covers 29 March 1996 through 24 September 2018. GroupLens sampled users who had rated at least 20 films. The [release documentation](https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html) describes the sampling and file formats.
