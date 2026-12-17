@@ -98,7 +98,7 @@
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Opening question"
+        "purpose": "Finder headline"
       },
       "body": {
         "displayName": "Body",
@@ -173,10 +173,10 @@
   ],
   "narrative": {
     "northStar": "Midnight cinema programme",
-    "overview": "Six illustrated posters bring the colour of a cinema lobby to a quiet midnight background. The large opening question gives the evening a conversational tone.\n\nWhen the viewer submits their choices, the same artwork becomes a set of small visual landmarks beside the film titles.",
+    "overview": "A moonlit lake frames the centred finder. Sample picks and the dated Malaysia chart appear below.",
     "keyCharacteristics": [
       "Sky blue controls on midnight",
-      "Italic emphasis in the opening question",
+      "Sky-blue chart ranks in italic type",
       "Compact ranked listings with a reason for each pick"
     ],
     "rules": [
@@ -187,7 +187,7 @@
       }
     ],
     "dos": [
-      "Do keep the 240 × 348 poster proportions in both views.",
+      "Do keep the 240 × 348 poster proportions in the results.",
       "Do show the match reason directly below genre, mood and runtime."
     ],
     "donts": [

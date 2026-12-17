@@ -57,13 +57,13 @@ components:
 
 **Creative North Star: "Midnight cinema programme"**
 
-Six illustrated posters bring the colour of a cinema lobby to a quiet midnight background. The large opening question gives the evening a conversational tone.
+A moonlit lake frames the centred finder. Sample picks and the dated Malaysia chart appear below.
 
 When the viewer submits their choices, the same artwork becomes a set of small visual landmarks beside the film titles.
 
 **Key Characteristics:**
 - Sky blue controls on midnight
-- Italic emphasis in the opening question
+- Sky-blue chart ranks in italic type
 - Compact ranked listings with a reason for each pick
 
 ## Colors
@@ -72,11 +72,11 @@ When the viewer submits their choices, the same artwork becomes a set of small v
 
 ## Typography
 
-Funnel Display carries the opening question, section headings (32px, 500) and film titles (20px, 600). Georgia italic enlarges the final word of the question to 1.1em. Funnel Sans carries body copy, controls (18px) and labels (15px).
+Funnel Display carries the finder headline, section headings (32px, 500) and film titles (20px, 600). Georgia italic marks chart ranks. Funnel Sans carries body copy, controls (18px) and labels (15px).
 
 ## Layout
 
-The two equal columns share a centred frame (90%, up to 1320px) with a 24px gap. The form fills its column and uses a 540px maximum in the stacked layout. At 1060px controls use smaller type. At 800px the layout stacks and the three-column poster grid becomes one strip of six. At 480px fields stack with 13px gaps.
+A single finder bar (up to 974px) sits above the lake. At 760px and below the fields stack. Sample results open below the finder, followed by a separate Netflix Malaysia chart.
 
 ## Elevation & Depth
 
@@ -84,11 +84,11 @@ Flat surfaces rely on fine borders and tonal changes. The help dialog dims the p
 
 ## Shapes
 
-Rounded fields and buttons share a silhouette. Poster corners tighten to 5px in the narrow strip. The dialog has the widest curves (16px).
+The finder bar has a 26px radius, the primary action 18px and the dialog 16px.
 
 ## Components
 
-- **Preferences** pair blue line icons with persistent labels. Native selects and the numeric field share a lightening border on hover. Keep the minute unit visible during edits and use native range validation.
+- **Preferences** pair blue line icons with persistent labels. Thin dividers separate the controls. Keep the minute unit visible during edits and use native range validation.
 - **Find movies** pairs a right arrow with a solid sky fill. It brightens on hover and scales to 98% on press. JavaScript enables submission once the finder is ready.
 - **Help and edit** use text buttons. Help turns blue on hover. The underlined edit action brightens and returns focus to genre when pressed. Keyboard focus uses a 3px ring with 4px clearance.
 - **Results** align two-digit ranks, 52px poster thumbnails and three lines of information. A thin top border separates entries. Empty results offer ways to broaden the search.
@@ -96,7 +96,7 @@ Rounded fields and buttons share a silhouette. Poster corners tighten to 5px in 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep the 240 × 348 poster proportions in both views.
+- **Do** keep the 240 × 348 poster proportions in the results.
 - **Do** show the match reason directly below genre, mood and runtime.
 
 ### Don't:

@@ -34,3 +34,9 @@ The preview uses a small in-memory list in [preview.js](frontend/js/preview.js).
 - [main.css](frontend/css/main.css) handles the responsive layout.
 - [finder.js](frontend/js/finder.js) renders picks and resets stale results.
 - [assets](frontend/assets/) holds original SVG posters and the MovieMind mark. The optional motion and moments modules come from design-taste-frontend.
+
+## Popular films
+
+The section below the finder shows a manually recorded top three from the [Netflix Malaysia movie chart](https://www.netflix.com/tudum/top10/malaysia) for 7–13 December 2026. It does not update automatically or affect the fictional results. To refresh the snapshot, update the dates and titles together in `frontend/index.html`.
+
+The [landscape](frontend/js/landscape.js) draws locally on a canvas. No external movie artwork or API key is required.
