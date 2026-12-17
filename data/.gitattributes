@@ -1,0 +1,2 @@
+# Preserve the source archive's exact bytes across platforms.
+raw/ml-latest-small/* -text
