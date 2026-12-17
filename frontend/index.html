@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="round" data-buttons="arrow" data-ground="sky" data-motion>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MovieMind | Movie finder</title>
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#0a0d14">
+  <meta name="description" content="Pick a genre, mood and time limit to find sample films for tonight.">
+  <meta property="og:title" content="MovieMind | Movie finder">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Find movies for your mood and see why they fit.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&amp;family=Funnel+Sans:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="assets/motion/motion.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    // Local files use the CSS entrance. Browsers restrict module imports over file URLs.
+    if (location.protocol !== 'file:') {
+      document.documentElement.classList.add('m-enter');
+      setTimeout(() => document.documentElement.classList.add('m-enter-done'), 700);
+      import('./assets/motion/motion.js');
+      addEventListener('DOMContentLoaded', () => import('./assets/moments/moments.js'));
+    }
+  </script>
+</head>
+<body>
+  <!-- Software | Night and sky blue | Funnel | poster collage | liquid type | arrow -->
+  <header class="nav">
+    <a class="skip" href="#finder">Skip to preferences</a>
+    <div class="wrap">
+      <a href="index.html" class="brand"><img src="assets/mark.svg" alt="" width="35" height="35">MovieMind</a>
+      <button id="help" onclick="document.querySelector('dialog').showModal()"><span aria-hidden="true">?</span> How it works</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" data-enter style="--h:1">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1 data-moment="liquid-type" data-moment-opts='{"strength":0.4}'>What’s playing <em>tonight?</em></h1>
+          <p>Pick a genre, a mood and how much time you have.</p>
+          <form id="finder" class="app-frame">
+          <label><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4m10 0h4M3 15h4m10 0h4M7 12h10"/></svg>Genre
+            <select name="genre"><option value="Any">Any genre</option><option>Adventure</option><option>Comedy</option><option>Drama</option><option>Romance</option><option>Sci-Fi</option><option>Thriller</option></select>
+          </label>
+          <label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14q4 5 8 0M9 9v1m6-1v1"/></svg>Mood
+            <select name="mood"><option value="Any">Any mood</option><option>Uplifting</option><option>Relaxing</option><option>Exciting</option><option>Emotional</option><option>Suspenseful</option></select>
+          </label>
+          <label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Time limit
+            <span class="time"><input name="minutes" type="number" min="1" max="600" required value="120" aria-label="Time limit in minutes"> min</span>
+          </label>
+          <button disabled class="btn btn--primary" type="submit">Find movies <span aria-hidden="true">→</span></button>
+        </form>
+          <small>Preview with 6 fictional films</small>
+          <noscript>Enable JavaScript to try the movie finder.</noscript>
+        </div>
+        <div class="posters" data-enter-media aria-hidden="true">
+          <img src="assets/posters/orbit.svg" width="240" height="348" alt="">
+          <img src="assets/posters/june.svg" width="240" height="348" alt="">
+          <img src="assets/posters/trail.svg" width="240" height="348" alt="">
+          <img src="assets/posters/parade.svg" width="240" height="348" alt="">
+          <img src="assets/posters/ferry.svg" width="240" height="348" alt="">
+          <img src="assets/posters/ice.svg" width="240" height="348" alt="">
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog aria-labelledby="about">
+    <h2 id="about">How MovieMind works</h2>
+    <p>Try six fictional movies. Set a time limit from 1 to 600 minutes. Longer films are left out.</p>
+    <p>Matches for both genre and mood come first. Films that match one choice follow, with shorter films first in a tie.</p>
+    <p>Leave both choices open to browse by length. Your selections stay in this tab.</p>
+    <form method="dialog"><button class="btn">Back to movies</button></form>
+  </dialog>
+</body>
+</html>
