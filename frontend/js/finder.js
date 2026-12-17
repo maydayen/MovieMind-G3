@@ -1,12 +1,10 @@
 const finder = document.querySelector('#finder');
 const panel = document.querySelector('#results');
-const posters = document.querySelector('.posters');
 const heading = panel.querySelector('h2');
 
 function renderPick({film, reason}) {
   const row = document.createElement('li');
   const image = document.createElement('img');
-  image.src = 'assets/posters/' + film.id + '.svg';
   image.alt = '';
   const info = document.createElement('div');
   const name = document.createElement('strong');
@@ -22,13 +20,13 @@ function renderPick({film, reason}) {
 
 function clearResults() {
   panel.hidden = true;
-  posters.hidden = false;
 }
 
 finder.addEventListener('input', clearResults);
 panel.querySelector('button').onclick = () => {
+  finder.elements.genre.focus({preventScroll: true});
   clearResults();
-  finder.elements.genre.focus();
+  window.scrollTo(0, 0);
 };
 
 finder.onsubmit = event => {
@@ -39,9 +37,8 @@ finder.onsubmit = event => {
   panel.querySelector('ol').replaceChildren(...picks.map(renderPick));
   heading.textContent = picks.length ? 'Your sample picks' : 'No films fit these choices';
   panel.querySelector('p').hidden = picks.length > 0;
-  posters.hidden = true;
   panel.hidden = false;
   heading.focus({preventScroll: true});
-  panel.scrollIntoView({block: 'nearest'});
+  panel.scrollIntoView({block: 'start'});
 };
 finder.querySelector('button').disabled = false;
