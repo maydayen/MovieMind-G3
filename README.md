@@ -1,42 +1,57 @@
 # MovieMind
 
-SCSE3103 Cognitive Computing · Group 3
+**SCSE3103 Cognitive Computing · Group 3**
 
-MovieMind helps viewers pick a movie by genre, mood and available viewing time.
+MovieMind helps viewers choose a film that fits their mood, preferred genre and available time. Each recommendation includes a short explanation so viewers can see which preferences it matches.
 
-## Phase 2
+The browser prototype uses **six fictional films** to demonstrate filtering, ranking and explanations. It runs locally with HTML, CSS and JavaScript. No account, API key or backend is required.
 
-The current scope is a browser-only interface built with HTML, CSS and JavaScript. The proposed Java Spring Boot service and MovieLens CSV integration are deferred.
+## Run MovieMind
 
-- `frontend/` contains the movie finder, styles, scripts and artwork.
-- `docs/` contains design and review notes.
-- `data/` reserves a place for future CSV inputs outside the frontend.
+1. [Download the repository](https://github.com/maydayen/MovieMind-G3/archive/refs/heads/main.zip) and extract it, or clone it with Git.
+2. Open `frontend/index.html` from the project folder in a modern browser with JavaScript enabled.
+3. Choose a genre and mood, enter a time limit of 1–600 whole minutes and select **Find movies**.
+4. Select **Edit preferences** to change the search.
 
-## Open the preview
+For a quick demonstration, choose **Comedy**, **Uplifting** and **88 minutes**. *A Very Small Parade* matches both preferences and fits the time limit exactly. Reduce the limit to 87 minutes and the interface offers ways to broaden the search.
 
-Open [frontend/index.html](frontend/index.html) from your local checkout in a modern browser with JavaScript enabled. No installation or server is needed. A static web server also works and enables the optional motion modules. The page requests Funnel fonts from Google Fonts and falls back to local system fonts offline.
+## How recommendations work
 
-## Try the interface
+1. **Filter by time.** Exclude films longer than the available viewing time.
+2. **Match preferences.** Award one point for an exact genre match and one for an exact mood match. An open preference contributes no points.
+3. **Rank and explain.** Show films with at least one match, highest score first. Break ties by shorter runtime. When both preferences are open, show all films within the time limit, shortest first.
 
-| Genre | Mood | Time | Expected result |
-| --- | --- | --- | --- |
-| Comedy | Uplifting | 88 | A Very Small Parade matches both choices |
-| Adventure | Emotional | 120 | Three partial matches, shortest first |
-| Any | Any | 600 | All six fictional titles |
-| Any | Any | 60 | Empty result with an option to edit preferences |
-| Any | Any | 0 | Browser validation prevents submission |
+The score counts matching preferences. It does not estimate how likely someone is to enjoy a film. MovieMind processes the selections in the browser without saving a viewing history.
 
-The preview uses a small in-memory list in [preview.js](frontend/js/preview.js). It filters by duration and orders by the number of matching preferences, then by runtime. These rules only demonstrate the interface. They do not implement clustering, fuzzy logic or the final recommendation model.
+## Demonstration cases
 
-## Frontend files
+| Genre | Mood | Minutes | Expected outcome |
+| --- | --- | ---: | --- |
+| Drama | Emotional | 120 | *Under the Ice* matches both choices and ranks above *Postcards from June*, which matches the mood only. |
+| Adventure | Emotional | 120 | Three one-point matches appear in runtime order, starting with *The Quiet Trail*. |
+| Any genre | Any mood | 600 | All six films appear, shortest first. |
+| Any genre | Any mood | 60 | No film fits. The viewer can edit the preferences. |
+| Any genre | Any mood | 0 | The browser blocks submission. |
 
-- [index.html](frontend/index.html) defines the finder, help dialog and result states.
-- [main.css](frontend/css/main.css) handles the responsive layout.
-- [finder.js](frontend/js/finder.js) renders picks and resets stale results.
-- [assets](frontend/assets/) holds original SVG posters and the MovieMind mark. The optional motion and moments modules come from design-taste-frontend.
+## Data and scope
 
-## Popular films
+The [sample catalogue and ranking rules](frontend/js/preview.js) make the demonstration reproducible. The separate **Popular in Malaysia** section shows a snapshot of the [Netflix Malaysia movie chart](https://www.netflix.com/tudum/top10/malaysia) for 7–13 December 2026. The chart does not update automatically or affect recommendations.
 
-The section below the finder shows a manually recorded top three from the [Netflix Malaysia movie chart](https://www.netflix.com/tudum/top10/malaysia) for 7–13 December 2026. It does not update automatically or affect the fictional results. To refresh the snapshot, update the dates and titles together in `frontend/index.html`.
+The project uses [MovieLens Latest Small](https://grouplens.org/datasets/movielens/latest/) from GroupLens Research as its research dataset. The [dataset snapshot and licence](https://github.com/maydayen/MovieMind-G3/tree/e019c8e8d54857c69b673ab6525e759a7343ea73/data) and [data dictionary](https://github.com/maydayen/MovieMind-G3/blob/e019c8e8d54857c69b673ab6525e759a7343ea73/data/data-dictionary.md) are available separately. The browser prototype uses the rules above. MovieLens-based clustering and fuzzy inference remain part of the proposed model.
 
-The [landscape](frontend/js/landscape.js) draws locally on a canvas. No external movie artwork or API key is required.
+## Project guide
+
+| File | Responsibility |
+| --- | --- |
+| [frontend/index.html](frontend/index.html) | Preference form, results, help dialog and popularity chart |
+| [frontend/css/main.css](frontend/css/main.css) | Responsive layout, typography and controls |
+| [frontend/js/finder.js](frontend/js/finder.js) | Form handling, result rendering and preference changes |
+| [frontend/js/preview.js](frontend/js/preview.js) | Fictional film records, matching rules and explanations |
+| [frontend/js/landscape.js](frontend/js/landscape.js) | Canvas illustration behind the finder |
+| [DESIGN.md](DESIGN.md) | Visual design and interaction guidelines |
+
+## Credits
+
+The interface uses original SVG posters, Funnel Display and Funnel Sans from Google Fonts, and optional motion modules from design-taste-frontend. System fonts are used when offline.
+
+F. Maxwell Harper and Joseph A. Konstan (2015). [The MovieLens Datasets: History and Context](https://doi.org/10.1145/2827872). *ACM Transactions on Interactive Intelligent Systems*, 5(4), Article 19.
