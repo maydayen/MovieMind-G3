@@ -29,7 +29,7 @@ header .wrap {justify-content:space-between}
 #help svg,.btn svg {fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;width:21px;height:21px}
 #help:hover,em {color:var(--p-accent)}
 .hero {position:relative;display:grid;align-items:center;min-height:100svh;padding:100px 0 17svh;background:#0c1c38}
-#sky {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#sky {position:absolute;z-index:0;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .wrap {position:relative;z-index:1;text-align:center}
 h1 {font:500 clamp(46px,6.55vw,96px)/1.05 var(--font-display);letter-spacing:-.04em;margin:0;text-wrap:balance;color:#f4f9ff}
 .hero-text p {font-size:clamp(17px,1.6vw,22px);margin:17px auto 42px;color:#e0edff;text-wrap:balance}
