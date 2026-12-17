@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 348" fill="#15131b" text-anchor="middle" font-family="Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="348" viewBox="0 0 240 348" fill="#15131b" text-anchor="middle" font-family="Arial,sans-serif">
 <rect width="240" height="348" fill="#ffbc34"/>
 <path d="M0 230Q50 130 121 198T240 168V348H0Z" fill="#f64d35"/>
 <g transform="rotate(-16 128 227)"><circle cx="119" cy="240" r="78" fill="#fff4d7"/><circle cx="119" cy="240" r="68" fill="#15131b"/><ellipse cx="96" cy="217" rx="8" ry="17" fill="#fff4d7"/><ellipse cx="141" cy="217" rx="8" ry="17" fill="#fff4d7"/><path d="M77 248q45 78 85 0" fill="none" stroke="#fff4d7" stroke-width="9"/></g>

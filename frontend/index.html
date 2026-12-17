@@ -33,15 +33,15 @@
     <a class="skip" href="#finder">Skip to preferences</a>
     <div class="wrap">
       <a href="index.html" class="brand"><img src="assets/mark.svg" alt="" width="35" height="35">MovieMind</a>
-      <button id="help" onclick="document.querySelector('dialog').showModal()"><span aria-hidden="true">?</span> How it works</button>
+      <button id="help" onclick="document.querySelector('dialog').showModal()"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 2.83Q12 12 12 14m0 3v.1"/></svg> How it works</button>
     </div>
   </header>
   <main>
     <section class="hero" data-enter style="--h:1">
       <div class="wrap">
         <div class="hero-text">
-          <h1 data-moment="liquid-type" data-moment-opts='{"strength":0.4}'>What’s playing <em>tonight?</em></h1>
-          <p>Pick a genre, a mood and how much time you have.</p>
+          <h1 data-moment="liquid-type" data-moment-opts='{"strength":0.4}'>Which movie <em>tonight?</em></h1>
+          <p>Choose a genre, mood and time limit.</p>
           <form id="finder" class="app-frame">
           <label><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4m10 0h4M3 15h4m10 0h4M7 12h10"/></svg>Genre
             <select name="genre"><option value="Any">Any genre</option><option>Adventure</option><option>Comedy</option><option>Drama</option><option>Romance</option><option>Sci-Fi</option><option>Thriller</option></select>
@@ -52,7 +52,7 @@
           <label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Time limit
             <span class="time"><input name="minutes" type="number" min="1" max="600" required value="120" aria-label="Time limit in minutes"> min</span>
           </label>
-          <button disabled class="btn btn--primary" type="submit">Find movies <span aria-hidden="true">→</span></button>
+          <button disabled class="btn btn--primary" type="submit">Find movies <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
         </form>
           <small>Preview with 6 fictional films</small>
           <noscript>Enable JavaScript to try the movie finder.</noscript>
